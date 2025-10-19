@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="calculatrice.css">
+  <title>Calculatrice Scientifique</title>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Écran -->
+    <section class="screen" id="screen">
+      0
+    </section>
+
+    <!-- Boutons -->
+    <section class="calc-buttons">
+      <!-- Fonctions de contrôle -->
+      <button class="calc-button double" data-action="clear">C</button>
+      <button class="calc-button" data-action="backspace">←</button>
+      <button class="calc-button" data-action="toggle-sign">±</button>
+      <button class="calc-button" data-value="/">÷</button>
+
+      <!-- Fonctions scientifiques -->
+      <button class="calc-button" data-action="sqrt">√</button>
+      <button class="calc-button" data-action="pow">x²</button>
+      <button class="calc-button" data-action="pow3">x³</button>
+      <button class="calc-button" data-action="exp">eˣ</button>
+
+      <button class="calc-button" data-value="7">7</button>
+      <button class="calc-button" data-value="8">8</button>
+      <button class="calc-button" data-value="9">9</button>
+      <button class="calc-button" data-value="*">×</button>
+
+      <button class="calc-button" data-value="4">4</button>
+      <button class="calc-button" data-value="5">5</button>
+      <button class="calc-button" data-value="6">6</button>
+      <button class="calc-button" data-value="-">−</button>
+
+      <button class="calc-button" data-value="1">1</button>
+      <button class="calc-button" data-value="2">2</button>
+      <button class="calc-button" data-value="3">3</button>
+      <button class="calc-button" data-value="+">+</button>
+
+      <button class="calc-button double" data-value="0">0</button>
+      <button class="calc-button" data-value=".">.</button>
+      <button class="calc-button" data-action="equals">=</button>
+
+      <!-- Fonctions trigonométriques et logarithmiques -->
+      <button class="calc-button" data-action="sin">sin</button>
+      <button class="calc-button" data-action="cos">cos</button>
+      <button class="calc-button" data-action="tan">tan</button>
+      <button class="calc-button" data-action="log">log</button>
+      <button class="calc-button" data-action="ln">ln</button>
+      <button class="calc-button" data-action="pi">π</button>
+      <button class="calc-button" data-action="e">e</button>
+    </section>
+  </div>
+
+  <script src="calculatrice.js"></script>
+</body>
+</html>

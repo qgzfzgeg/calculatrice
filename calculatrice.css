@@ -1,0 +1,98 @@
+/* ---- Style général ---- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ---- Wrapper ---- */
+.wrapper {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  width: 360px; /* Légèrement plus large pour les boutons scientifiques */
+}
+
+/* ---- Écran ---- */
+.screen {
+  background: #252539;
+  color: #fff;
+  font-size: 2rem;
+  text-align: right;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  min-height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  word-break: break-all; /* Pour éviter que les nombres longs dépassent */
+}
+
+/* ---- Boutons ---- */
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+}
+
+/* Boutons principaux (chiffres et opérateurs) */
+.calc-button {
+  background: #3b3b58;
+  border: none;
+  border-radius: 12px;
+  padding: 18px;
+  font-size: 1.3rem;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover et active */
+.calc-button:hover {
+  background: #50507a;
+}
+
+.calc-button:active {
+  background: #6c6ca0;
+}
+
+/* Boutons doubles (0 ou autres) */
+.calc-button.double {
+  grid-column: span 2;
+}
+
+/* Dernier bouton (=) */
+.calc-button[data-action="equals"] {
+  background: #ff6b6b;
+}
+
+.calc-button[data-action="equals"]:hover {
+  background: #ff8787;
+}
+
+/* Boutons scientifiques */
+.calc-button[data-action]:not([data-action="clear"]):not([data-action="backspace"]):not([data-action="equals"]) {
+  background: #4b4b70;
+}
+
+.calc-button[data-action]:not([data-action="clear"]):not([data-action="backspace"]):not([data-action="equals"]):hover {
+  background: #606090;
+}
+
+/* Boutons de contrôle (C et ←) */
+.calc-button[data-action="clear"],
+.calc-button[data-action="backspace"] {
+  background: #ff9f43;
+}
+
+.calc-button[data-action="clear"]:hover,
+.calc-button[data-action="backspace"]:hover {
+  background: #ffb766;
+}
